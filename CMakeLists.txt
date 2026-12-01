@@ -21,6 +21,12 @@ add_library(mmbUtils STATIC
     mmbUtils/include/mmb/bits/BitsHandler.inl
 
     mmbUtils/src/bits/BitsHandler.cpp
+
+    # Algorithms
+    mmbUtils/include/mmb/Algorithms.h
+    mmbUtils/include/mmb/algorithms/StringAlgorithms.h
+
+    mmbUtils/src/algorithms/StringAlgorithms.cpp
 )
 add_library(mmb::Utils ALIAS mmbUtils)
 
