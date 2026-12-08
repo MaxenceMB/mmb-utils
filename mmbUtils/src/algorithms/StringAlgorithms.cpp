@@ -11,8 +11,9 @@ namespace mmb
 		while ((index = trimmed.find(_delimiter)) != std::string::npos)
 		{
 			_out.emplace_back(trimmed.substr(0, index));
-			trimmed = trimmed.substr(index);
+			trimmed = trimmed.substr(index + 1);
 		}
+		_out.emplace_back(trimmed);
 	}
 
 } // namespace mmb
