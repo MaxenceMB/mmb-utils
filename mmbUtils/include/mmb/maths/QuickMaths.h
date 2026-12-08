@@ -10,4 +10,6 @@ namespace mmb
 
 } // namespace mmb
 
+#include <mmb/maths/QuickMaths.inl>
+
 #endif // Include guard MMB_UTILS_MATHS_QUICK_MATHS_H
