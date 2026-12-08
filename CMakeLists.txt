@@ -27,6 +27,11 @@ add_library(mmbUtils STATIC
     mmbUtils/include/mmb/algorithms/StringAlgorithms.h
 
     mmbUtils/src/algorithms/StringAlgorithms.cpp
+
+    # Maths
+    mmbUtils/include/mmb/Maths.h
+    mmbUtils/include/mmb/maths/QuickMaths.h
+    mmbUtils/include/mmb/maths/QuickMaths.inl
 )
 add_library(mmb::Utils ALIAS mmbUtils)
 
