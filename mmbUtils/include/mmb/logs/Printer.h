@@ -95,6 +95,12 @@ namespace mmb
 	template<typename T>
 	void printVectorAsBits(const std::vector<T>& _v, bool _endNewLine = false, bool _newLine = false);
 
+	/// <summary>
+	/// 
+	/// </summary>
+	/// <param name="_command"></param>
+	void HelloWorld(const std::string& _command);
+
 } // namespace mmb
 
 #include <mmb/logs/Printer.inl>

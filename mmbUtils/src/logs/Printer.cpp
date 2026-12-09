@@ -43,4 +43,12 @@ namespace mmb
 	{
 		printStyled(_tag, _log, BG_RED, FG_WHITE, BG_BLACK, FG_RED);
 	}
+
+	void HelloWorld(const std::string& _command)
+	{
+		if (_command == "print")
+		{
+			std::cout << "Hello World !" << std::endl;
+		}
+	}
 }
