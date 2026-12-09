@@ -8,7 +8,7 @@ namespace mmb
 	template<typename T>
 	T clamp(const T& _value, const T& _minInclusive, const T& _maxInclusive)
 	{
-		return std::max(std::min(_value, _maxInclusive), _minInclusive);
+		return (std::max)((std::min)(_value, _maxInclusive), _minInclusive);
 	}
 
 } // namespace mmb
